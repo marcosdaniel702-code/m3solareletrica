@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>M3 Solar e Elétrica</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f7fa;
+}
+
+header {
+    background: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+header h2 {
+    color: #0a2540;
+}
+
+header a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #333;
+}
+
+.banner {
+    height: 90vh;
+    background: linear-gradient(rgba(10,37,64,0.8), rgba(10,37,64,0.8)),
+    url('https://images.unsplash.com/photo-1509395176047-4a66953fd231');
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 50px;
+}
+
+.banner h1 {
+    font-size: 48px;
+    max-width: 600px;
+}
+
+.btn {
+    background: #25d366;
+    padding: 15px 25px;
+    border-radius: 6px;
+    color: white;
+    text-decoration: none;
+    margin-top: 20px;
+    width: fit-content;
+}
+
+.section {
+    padding: 70px 40px;
+    text-align: center;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px,1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+input, select {
+    padding: 12px;
+    margin: 10px 0;
+}
+
+footer {
+    background: #0a2540;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25d366;
+    padding: 15px;
+    border-radius: 50%;
+    color: white;
+    text-decoration: none;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h2>M3 Solar</h2>
+    <div>
+        <a href="#servicos">Serviços</a>
+        <a href="#agenda">Agendamento</a>
+    </div>
+</header>
+
+<section class="banner">
+    <h1>Energia inteligente para sua casa e empresa ⚡</h1>
+    <p>Reduza custos e aumente sua eficiência com especialistas</p>
+    <a class="btn" href="#agenda">Agendar serviço</a>
+</section>
+
+<section id="servicos" class="section">
+    <h2>Serviços</h2>
+    <div class="services">
+        <div class="card">Energia Solar</div>
+        <div class="card">Projetos Elétricos</div>
+        <div class="card">Manutenção</div>
+        <div class="card">SPDA</div>
+    </div>
+</section>
+
+<section id="agenda" class="section">
+    <h2>Agende seu atendimento</h2>
+
+```
+<form action="https://formsubmit.co/energiasolarm3@gmail.com" method="POST">
+    <input type="text" name="nome" placeholder="Seu nome" required>
+    <input type="tel" name="telefone" placeholder="Telefone" required>
+
+    <select name="servico">
+        <option>Energia solar</option>
+        <option>Instalação elétrica</option>
+        <option>Manutenção</option>
+    </select>
+
+    <input type="date" name="data" required>
+    <input type="time" name="hora" required>
+
+    <button class="btn">Agendar</button>
+</form>
+```
+
+</section>
+
+<footer>
+    <p>© 2026 M3 Solar e Elétrica</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/558699694770">💬</a>
+
+</body>
+</html>
